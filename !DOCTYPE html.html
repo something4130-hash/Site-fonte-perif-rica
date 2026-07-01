@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baixar Fonte - Perifeteca Prototipo</title>
+    <style>
+        /* Incorporando a fonte para visualização no site */
+        @font-face {
+            font-family: 'Perifeteca Prototipo';
+            src: url('Perifeteca Prototipo (1).otf') format('opentype');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        :root {
+            --primary-color: #4F46E5;
+            --background-color: #F9FAFB;
+            --card-background: #FFFFFF;
+            --text-color: #111827;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 90%;
+            background: var(--card-background);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .font-preview {
+            font-family: 'Perifeteca Prototipo', sans-serif;
+            font-size: 2.5rem;
+            margin: 30px 0;
+            padding: 15px;
+            border: 1px dashed #D1D5DB;
+            border-radius: 8px;
+            outline: none;
+        }
+
+        .btn-download {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 12px 24px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: background 0.2s;
+            font-size: 1.1rem;
+            box-shadow: 0 2px 4px rgba(79, 70, 229, 0.4);
+        }
+
+        .btn-download:hover {
+            background-color: #4338CA;
+        }
+
+        .instructions {
+            text-align: left;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #4B5563;
+            border-top: 1px solid #E5E7EB;
+            padding-top: 20px;
+        }
+
+        .instructions h3 {
+            color: var(--text-color);
+            margin-bottom: 10px;
+        }
+
+        .instructions ul {
+            padding-left: 20px;
+        }
+
+        .instructions li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Download da Fonte</h1>
+        <p>Baixe a fonte tipográfica <strong>Perifeteca Prototipo</strong> para seus projetos.</p>
+
+        <div class="font-preview" contenteditable="true">
+            Abc Perifeteca
+        </div>
+        <p style="font-size: 0.85rem; color: #6B7280; margin-top: -20px; margin-bottom: 30px;">(Clique acima para testar o texto com a sua fonte)</p>
+
+        <a href="Perifeteca Prototipo (1).otf" download="Perifeteca Prototipo.otf" class="btn-download">
+            Baixar Fonte (.OTF)
+        </a>
+
+        <div class="instructions">
+            <h3>Como usar nas plataformas:</h3>
+            <ul>
+                <li><strong>Windows / Mac (Office e Adobe):</strong> Dê dois cliques no arquivo baixado e clique em "Instalar". Reinicie o Word, Photoshop, Illustrator, etc., e ela aparecerá na lista de fontes.</li>
+                <li><strong>Canva (Pro):</strong> Vá em "Kit de Marca", clique em "Fontes" -> "Fazer upload de uma fonte" e selecione o arquivo baixado.</li>
+                <li><strong>CapCut / Outros editores:</strong> Na ferramenta de texto, procure pela opção "Importar fonte" ou "Carregar fonte do sistema".</li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>
